@@ -1,0 +1,17 @@
+2026-02-10 11:59:39 | >> Server started
+2026-02-10 11:59:44 | >> Client connected: ('127.0.0.1', 56425)
+2026-02-10 11:59:57 | >> Received: 43-65
+2026-02-10 11:59:57 | >> Result sent: -22
+2026-02-10 12:00:08 | >> Received: 13-4
+2026-02-10 12:00:08 | >> Result sent: 9
+2026-02-10 12:00:15 | >> Received: trer
+2026-02-10 12:00:15 | >> ERROR while evaluating 'trer': name 'trer' is not defined
+2026-02-10 12:00:15 | >> Result sent: >> ERROR in expression . . .
+2026-02-10 12:00:43 | >> Received: tre
+2026-02-10 12:00:43 | >> ERROR while evaluating 'tre': name 'tre' is not defined
+2026-02-10 12:00:43 | >> Result sent: >> ERROR in expression . . .
+2026-02-10 12:00:50 | >> Received: 887*7
+2026-02-10 12:00:50 | >> Result sent: 6209
+2026-02-10 12:00:53 | >> Received: exit
+2026-02-10 12:00:53 | >> Server closed by client command
+2026-02-10 12:00:53 | >> Server stopped.
